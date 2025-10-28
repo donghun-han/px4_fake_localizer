@@ -4,9 +4,9 @@ from launch_ros.actions import Node
 def generate_launch_description():
     return LaunchDescription([
         Node(
-            package='fake_localizer',
-            executable='fake_localizer_node',
-            name='fake_localizer',
+            package='px4_fake_localizer',
+            executable='px4_fake_localizer_node',
+            name='px4_fake_localizer',
             output='screen',
         )
     ])
